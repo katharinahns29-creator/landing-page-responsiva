@@ -1,0 +1,536 @@
+/*ESTILO GERAL*/
+
+/*REMOVE MARGENS E ESPAÇO*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+/*define cor do fundo do site*/
+body{
+    background-color: rgb(0, 0, 0);
+    height: 100vh;
+}
+
+/*CENTRALIZA E LIMITA A LARGURA*/
+.interface{
+
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/*USADO PARA O MENU*/
+.flex{
+    display: flex;
+}
+
+/*ESTILIZANDO O MENU DO SITE*/
+.btn-contato button{
+    padding: 12px 10px;
+    font-size: 15px;
+    font-weight: 600;
+    background-color: blueviolet;
+    border: 0;
+    border-radius: 30px; 
+    transition: 1.2s;
+}
+
+h2.titulo{
+   color: #fff;
+   font-size: 38px;
+   text-align: center;
+}
+
+h2.titulo span{
+    color: blueviolet;
+}
+
+
+/*ESTILODO CABEÇALHO*/
+/*ESPAÇO DA LOGO/MENU/BOTÃO*/
+
+header{
+    padding: 40px 4%;
+}
+
+header > .interface{
+    display: flex;
+    align-items:center;
+    justify-content: space-between;
+}
+
+/*ZOOM AO PASSAR O MOUSE MENU*/
+header a{
+    color: blueviolet;
+    text-decoration: none;
+    display: inline-block;
+    transition: .2s;
+}
+
+header a:hover{
+    color: rgb(118, 85, 151);
+    transform:scale(1.05);
+}
+
+header nav ul{
+    list-style-type: none;
+
+}
+
+header nav ul li{
+    display: inline-block;
+    padding: 0 40px;
+}
+
+/*IMAGEM LOGO*/
+img {
+    width: 200px;
+    height: auto;
+}
+
+/* logo da imagem parada */
+header .logo a, header .logo img {
+    transform: none;     /* remove scale */
+    transition: none;    /* remove transição */
+}
+
+/*botões de contato*/
+.btn-contato button:hover{
+    box-shadow: 0 0 15px blueviolet;
+    transform: scale(1.12);
+     padding: 10px 25px; 
+}
+
+/*ESTILO DO TOPO DO SITE*/
+section .topo-do-site{
+    padding: 40px 4%;
+}
+
+section .topo-do-site .flex{
+    align-items: center;
+    justify-content: center;
+    gap: 90px;
+}
+
+.topo-do-site h1{
+    color: #fff;
+    font-size: 40px;
+    line-height: 40px;
+}
+
+.topo-do-site .txt-logo h1 span{
+    color: blueviolet;
+    
+}
+
+.topo-do-site .txt-logo p{
+    color: #fff;
+    margin: 40px 0;
+
+}
+/*IMAGEM FLUTUA COM SOBRA E BORDAR*/
+.topo-do-site .img-topo img{
+    position: relative;
+    animation: flutuar 2s ease-in-out infinite alternate;
+    box-shadow: 0 0 40px 15px #8A2BE2;
+    border-radius: 200px;
+    left: 30px;  /* desloca 30px para a direita */
+    top: -25px;  /* sobe a imagem 20px */
+
+}
+
+
+@keyframes flutuar{
+    0%{
+        top: 0;
+    }
+    100%{
+        top: 30px;
+    }
+}
+
+/* RESPONSIVO CABEÇALHO */
+@media screen and (max-width: 768px){
+/*CLASSES GERAIS*/
+    
+    .topo-do-site .flex{
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+    .img-topo{
+        transform: translateY(-50px) translateX(-15px);
+
+    }
+
+    .menu-desktop,.btn-contato{
+        display: none;
+    }
+    
+
+ }
+
+
+/*--ESTILOS DAS ESPECIALIDADES--*/
+/* CRIANDO CARDS AO PASSAR O MOUSE DESTACA */
+
+.especiliadades {
+    padding: 60px 4%;
+}
+
+/* título */
+.especiliadades .titulo {
+    text-align: center;
+    font-size: 34px;
+    margin-bottom: 40px;
+}
+
+.especiliadades .titulo span {
+    color: blueviolet;
+}
+
+/* container flex */
+.especiliadades .flex {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* caixas */
+.esps-box {
+    background-color: #1e1e1e;
+    width: 300px;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+/* efeito hover */
+.esps-box:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px #8A2BE2
+}
+
+
+/* títulos dos cards */
+.esps-box h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    color: #8A2BE2;
+}
+
+/* texto */
+.esps-box p {
+    font-size: 15px;
+    line-height: 1.5;
+    color: #ccc;
+}
+
+/* responsivo */
+@media screen and (max-width: 768px) {
+    .esps-box {
+        width: 100%;
+    }
+}
+
+/*ESTILO DO SOBRE*/
+.sobre {
+    padding: 60px 4%;
+    background-color: #000; /* fundo preto */
+}
+
+/*imagem*/
+.sobre .flex {
+    display: flex;
+    align-items: flex-start; /* alinha ao topo da imagem */
+    justify-content: flex-start;
+    gap: 50px;
+    flex-wrap: nowrap; /* impede que a imagem vá para cima do texto */
+}
+
+.sobre .img-sobre img {
+    width: 300px;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 0 20px #8A2BE2; /* efeito leve de destaque */
+}
+
+/*texto*/
+.sobre .txt-sobre {
+    max-width: 600px; /* limita a largura do texto */
+}
+
+.sobre .txt-sobre h2 {
+    font-size: 32px;
+    color: #fff; /* texto branco */
+    margin-bottom: 20px;
+}
+
+.sobre .txt-sobre h2 span {
+    color: blueviolet; /* destaque do nome */
+}
+
+.sobre .txt-sobre p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #fff; /* textos brancos */
+    margin-bottom: 15px;
+}
+
+/* RESPONSIVO PARA FUNCIONAL EM CLL/TABLET*/
+@media screen and (max-width: 1024px) {
+    .sobre .flex {
+        flex-direction: column; /* somente em telas bem menores */
+        align-items: center;
+        text-align: center;
+    }
+
+    .sobre .img-sobre img {
+        width: 80%;
+        max-width: 300px;
+    }
+
+    .sobre .txt-sobre {
+        max-width: 100%;
+    }
+}
+
+.sobre .social-bn button{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: none;
+    background-color: #8A2BE2;
+    font-size: 15px;
+    cursor: pointer;
+    margin: 0 5px;
+    box-shadow: 0 0 12px blueviolet;
+    transform: scale(1.0);
+  
+
+}
+
+/*ESTILO DO PORTFÓLIO*/
+
+/* SEÇÃO PORTFÓLIO */
+section.Portfolio{
+    padding: 80px 4%;
+    box-shadow: 0 0 40px 10px #ffffff14;
+}
+
+/* ORGANIZA OS PROJETOS */
+section.Portfolio .flex{
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* QUADRADOS DOS PROJETOS */
+.img-port{
+    width: 360px;
+    height: 460px;
+
+    background-size: cover;
+    background-position: center top;
+    background-repeat: no-repeat;
+
+    border-radius: 40px;
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+
+    animation: mover-bg 3s ease-in-out infinite alternate;
+
+    box-shadow: 0 10px 25px #8A2BE2;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+/* MOVIMENTO LEVE DO QUADRADO (OPCIONAL) */
+.img-port:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px #8A2BE2;
+}
+
+/* PELÍCULA SEMPRE VISÍVEL */
+.img-port .overlay{
+    position: absolute;
+    inset: 0;
+
+    background-color: rgba(54, 53, 53, 0.249);
+    border-radius: 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #fff;
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* ANIMAÇÃO DA IMAGEM */
+@keyframes mover-bg{
+    0%{
+        background-position: center top;
+    }
+    100%{
+        background-position: center bottom;
+    }
+}
+
+/* RESPONSIVO */
+@media screen and (max-width: 768px){
+    .img-port{
+        width: 90%;
+        height: 360px;
+    }
+}
+
+/* ESTILO DO FORMULARIO FINAL DE CONTATO*/
+.section-3{
+    padding: 65px 4%;
+}
+
+.section-3 h2{
+    text-align: center;
+    align-items:center;
+    font-size: 2.5rem;
+} 
+    
+form{
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 40px;
+}
+
+form input, form textarea{
+    width: 100%;
+    background-color: rgba(45, 44, 44, 0.925);
+    border: 0;
+    outline: 0;
+    padding: 15px 15px;
+    border-radius: 15px;
+    color: #fff;
+    font-size: 17px;
+}
+form textarea{
+    resize: none;
+    max-height: 200px;
+}
+form .btn-enviar{
+    margin-top: 20px;
+    text-align: center;
+}
+form .btn-enviar input{
+    width: 110px;
+    background-color:#8A2BE2;
+    color: black;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+/* ===== RODAPÉ ===== */
+.rodape{
+    background-color: #000;
+    padding: 60px 4% 30px;
+    box-shadow: 0 -10px 30px #ffffff14;
+}
+
+.rodape .flex{
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+/* LOGO */
+.rodape-logo h2{
+    color: #fff;
+    font-size: 26px;
+}
+
+.rodape-logo h2 span{
+    color: blueviolet;
+}
+
+.rodape-logo p{
+    color: #ccc;
+    margin-top: 10px;
+}
+
+/* LINKS */
+.rodape-links h3,
+.rodape-social h3{
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+.rodape-links ul{
+    list-style: none;
+}
+
+.rodape-links ul li{
+    margin-bottom: 8px;
+}
+
+.rodape-links ul li a{
+    color: #ccc;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.rodape-links ul li a:hover{
+    color: blueviolet;
+}
+
+/* REDES SOCIAIS */
+.rodape-social .social-bn button{
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    border: none;
+    background-color: blueviolet;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    margin-right: 8px;
+    transition: 0.3s;
+}
+
+.rodape-social .social-bn button:hover{
+    transform: scale(1.1);
+    box-shadow: 0 0 15px blueviolet;
+}
+
+/* COPYRIGHT */
+.rodape-copy{
+    margin-top: 40px;
+    text-align: center;
+    border-top: 1px solid #333;
+    padding-top: 20px;
+}
+
+.rodape-copy p{
+    color: #777;
+    font-size: 14px;
+}
+
+/* RESPONSIVO */
+@media screen and (max-width: 768px){
+    .rodape .flex{
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+
+
+    
